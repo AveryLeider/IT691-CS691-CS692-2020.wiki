@@ -4,7 +4,7 @@
 
 ## CS691
 
-**Team 2 - Symbolic Set Theory For Scientists**
+### **Team 2 - Symbolic Set Theory For Scientists**
 
 Paula Medina, Maurice Karnaugh, Charles C. Tappert and Avery Leider
 
