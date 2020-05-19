@@ -14,8 +14,6 @@ Paula Medina, Maurice Karnaugh, Charles C. Tappert and Avery Leider
 
 - [Drafts and Feedback](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2002%20-%20Symbolic%20Sets/Drafts%20and%20Feedback)
 
-
-
 ## CS692
 
 ### Projects
@@ -29,6 +27,10 @@ Frank Russo, Ramya Raju, Carlo Clarke, Ning Yang, Anthony Escalona, Charles C. T
 - [Presentation](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Team%2001%20-%20Software%20Bug%20Triage%20using%20Machine%20Learning%20and%20Natural%20Language%20Processing/presentation.pptx)
 
 - [Drafts](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2001%20-%20Software%20Bug%20Triage%20using%20Machine%20Learning%20and%20Natural%20Language%20Processing/Drafts)
+
+
+***
+
 
 **Team 3 - Design Factors of 5G and Innovations to the Medical Field**
 
