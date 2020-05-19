@@ -18,7 +18,9 @@ Paula Medina, Maurice Karnaugh, Charles C. Tappert and Avery Leider
 
 ### Projects
 
-**Team 1** - Software Bug Triage using Machine Learning and Natural Language Processing
+**Team 1 - Software Bug Triage using Machine Learning and Natural Language Processing**
+
+Frank Russo, Ramya Raju, Carlo Clarke, Ning Yang, Anthony Escalona, Charles C. Tappert and Avery Leider
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2001%20-%20Software%20Bug%20Triage%20using%20Machine%20Learning%20and%20Natural%20Language%20Processing/Final%20Technical%20Paper.pdf)
 
