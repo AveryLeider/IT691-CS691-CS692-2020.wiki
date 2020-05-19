@@ -20,7 +20,7 @@ Software Bug Triage using Machine Learning and Natural Language Processing - **T
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2001%20-%20Software%20Bug%20Triage%20using%20Machine%20Learning%20and%20Natural%20Language%20Processing/Final%20Technical%20Paper.pdf)
 
-- [Drafts and Feedback](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2001%20-%20Software%20Bug%20Triage%20using%20Machine%20Learning%20and%20Natural%20Language%20Processing/Drafts%20and%20Feedback)
+- [Drafts](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2001%20-%20Software%20Bug%20Triage%20using%20Machine%20Learning%20and%20Natural%20Language%20Processing/Drafts)
 
 Design Factors of 5G and Innovations to the Medical Field - **Team 3**
 
