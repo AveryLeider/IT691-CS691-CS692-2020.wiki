@@ -76,6 +76,8 @@ Facebook Deepfakes Detection Challenge - **Team 9**
 
 Public Safety Mobile App - **Team 11**
 
-- [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Mobile_App_for_Public_Safety-draft-2.pdf)
+- [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2011%20-%20Public%20Safety%20Mobile%20App/Final%20Technical%20Paper.pdf)
+
+- [Drafts and Reports](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2011%20-%20Public%20Safety%20Mobile%20App/Drafts%20and%20Reports)
 
 
