@@ -28,7 +28,9 @@ Frank Russo, Ramya Raju, Carlo Clarke, Ning Yang, Anthony Escalona, Charles C. T
 
 - [Drafts](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2001%20-%20Software%20Bug%20Triage%20using%20Machine%20Learning%20and%20Natural%20Language%20Processing/Drafts)
 
-**Team 3** - Design Factors of 5G and Innovations to the Medical Field
+**Team 3 - Design Factors of 5G and Innovations to the Medical Field**
+
+Irwin Narayan, Vinod Antony, Guy Butler, Adrian Johnson, Charles C. Tappert and Avery Leider
 
 - [Presentation](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2003%20-%20Design%20Factors%20of%205G%20and%20Innovations%20to%20the%20Medical%20Field/Presentation.pdf)
 
