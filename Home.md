@@ -56,6 +56,6 @@
 
 **Public Safety Mobile App - Team 11**
 
-- [View PDF](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Mobile_App_for_Public_Safety-draft-2.pdf)
+- [PDF Download](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Mobile_App_for_Public_Safety-draft-2.pdf)
 
 
