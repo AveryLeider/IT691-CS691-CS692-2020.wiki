@@ -6,7 +6,7 @@
 
 ### Projects
 
-Symbolic Sets - **Team 2**
+**Team 2** - Symbolic Sets
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2002%20-%20Symbolic%20Sets/Final%20Technical%20Paper.pdf)
 
@@ -16,13 +16,13 @@ Symbolic Sets - **Team 2**
 
 ### Projects
 
-Software Bug Triage using Machine Learning and Natural Language Processing - **Team 1**
+**Team 1** - Software Bug Triage using Machine Learning and Natural Language Processing
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2001%20-%20Software%20Bug%20Triage%20using%20Machine%20Learning%20and%20Natural%20Language%20Processing/Final%20Technical%20Paper.pdf)
 
 - [Drafts](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2001%20-%20Software%20Bug%20Triage%20using%20Machine%20Learning%20and%20Natural%20Language%20Processing/Drafts)
 
-Design Factors of 5G and Innovations to the Medical Field - **Team 3**
+**Team 3** - Design Factors of 5G and Innovations to the Medical Field
 
 - [Presentation](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2003%20-%20Design%20Factors%20of%205G%20and%20Innovations%20to%20the%20Medical%20Field/Presentation.pdf)
 
@@ -30,13 +30,13 @@ Design Factors of 5G and Innovations to the Medical Field - **Team 3**
 
 - [Drafts & Reports](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2003%20-%20Design%20Factors%20of%205G%20and%20Innovations%20to%20the%20Medical%20Field/Drafts%20and%20Weekly%20Reports)
 
-Quantum Computing Architectures Affect Resulting Probabilistic Outputs - **Team 4**
+**Team 4** - Quantum Computing Architectures Affect Resulting Probabilistic Outputs
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2004%20-%20Quantum%20Computing%20Architectures%20Affect%20Resulting%20Probabilistic%20Outputs/Final%20Technical%20Paper.pdf)
 
 - [Drafts](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2004%20-%20Quantum%20Computing%20Architectures%20Affect%20Resulting%20Probabilistic%20Outputs/Drafts)
 
-Security in SCADA Improved by Machine Learning and AI - **Team 5**
+**Team 5** - Security in SCADA Improved by Machine Learning and AI
 
 - [Presentation](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Team%2005%20-%20Security%20in%20SCADA%20Improved%20by%20Machine%20Learning%20and%20AI/Presentation.pptx)
 
@@ -44,19 +44,19 @@ Security in SCADA Improved by Machine Learning and AI - **Team 5**
 
 - [Drafts and Files](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2005%20-%20Security%20in%20SCADA%20Improved%20by%20Machine%20Learning%20and%20AI/Drafts%20and%20Files)
 
-Improving how Emergency Rooms in Haiti Handle Patients' Information - **Team 6**
+**Team 6** - Improving how Emergency Rooms in Haiti Handle Patients' Information
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Team%2006%20-%20Improving%20how%20Emergency%20Rooms%20in%20Haiti%20Handle%20Patients'%20Information/Final%20Technical%20Paper.docx)
 
 - [Drafts and Reports](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2006%20-%20Improving%20how%20Emergency%20Rooms%20in%20Haiti%20Handle%20Patients'%20Information/Drafts%20and%20Weekly%20Report)
 
-Using AI Enabled Robotic Fish to Combat Environmental Waste - **Team 7**
+**Team 7** - Using AI Enabled Robotic Fish to Combat Environmental Waste
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2007%20-%20Using%20AI%20Enabled%20Robotic%20Fish%20to%20Combat%20Environmental%20Waste/Final%20Technical%20Paper.pdf)
 
 - [Drafts](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2007%20-%20Using%20AI%20Enabled%20Robotic%20Fish%20to%20Combat%20Environmental%20Waste/Drafts)
 
-Adopting Blockchain in the Digital Music Industry - **Team 8**
+**Team 8** - Adopting Blockchain in the Digital Music Industry
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2008%20-%20Adopting%20Blockchain%20in%20the%20Digital%20Music%20Industry/Final%20Technical%20Paper.pdf)
 
@@ -66,7 +66,7 @@ Adopting Blockchain in the Digital Music Industry - **Team 8**
 
 - [Drafts](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2008%20-%20Adopting%20Blockchain%20in%20the%20Digital%20Music%20Industry/Drafts)
 
-Facebook Deepfakes Detection Challenge - **Team 9**
+**Team 9** Facebook Deepfakes Detection Challenge
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2009%20-%20Facebook%20Deepfakes%20Detection%20Challenge/Final%20Technical%20Paper.pdf)
 
@@ -74,7 +74,7 @@ Facebook Deepfakes Detection Challenge - **Team 9**
 
 - [Drafts + Files](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2009%20-%20Facebook%20Deepfakes%20Detection%20Challenge/Drafts%20and%20Files)
 
-Public Safety Mobile App - **Team 11**
+**Team 11** Public Safety Mobile App
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2011%20-%20Public%20Safety%20Mobile%20App/Final%20Technical%20Paper.pdf)
 
