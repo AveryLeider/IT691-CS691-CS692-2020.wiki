@@ -8,7 +8,9 @@
 
 Symbolic Sets - **Team 2**
 
-- [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%202%20%20Symbolic%20Sets%20and%20the%20Real%20Line_attempt_2020-05-07-09-53-25_Symbolic_Set_Theory_for_Scientists%20(5).pdf)
+- [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2002%20-%20Symbolic%20Sets/Final%20Technical%20Paper.pdf)
+
+- [Drafts and Feedback](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2002%20-%20Symbolic%20Sets/Drafts%20and%20Feedback)
 
 ## CS692
 
