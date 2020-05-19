@@ -32,7 +32,9 @@
 
 - [Presentation](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%209%20%20Deepfakes%20Detection%20Challenge_attempt_2020-05-07-08-52-52_deepfakes%20presentationfinal%20.pptx)
 
-**Improving how Emergency Rooms in Haiti Handle Patients' Information**
+**Improving how Emergency Rooms in Haiti Handle Patients' Information - Team 6**
+
+[PDF Download](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%206%20%20INFOSEC%20AI%20Accelerators%20for%20Haiti_attempt_2020-05-07-21-04-05_Improving%20how%20Emerge4253DDCC56C189C6270DE36D7FFE3C13.docx)
 
 **Public Safety Mobile App**
 
