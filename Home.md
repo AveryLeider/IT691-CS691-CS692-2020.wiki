@@ -26,7 +26,11 @@
 
 - [PDF Download](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%203%20%20Design%20Factors%20in%20SOHO%20served%20by%205G%20Dmark_attempt_2020-05-07-21-38-04_IT%20691%20final%2049B7AD203235834A7CBC0BD75F237555.pdf)
 
-**Facebook Deepfakes Detection Challenge**
+**Facebook Deepfakes Detection Challenge - Team 9**
+
+[PDF Download](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%209%20%20Deepfakes%20Detection%20Challenge_attempt_2020-05-07-08-52-52_Deepfakes.pdf)
+
+[Presentation](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%209%20%20Deepfakes%20Detection%20Challenge_attempt_2020-05-07-08-52-52_deepfakes%20presentationfinal%20.pptx)
 
 **Improving how Emergency Rooms in Haiti Handle Patients' Information**
 
