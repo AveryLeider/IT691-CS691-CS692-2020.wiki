@@ -6,7 +6,7 @@
 
 ### Projects
 
-**Team 2** - Symbolic Sets
+**Team 2** - Symbolic Set Theory For Scientists
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2002%20-%20Symbolic%20Sets/Final%20Technical%20Paper.pdf)
 
