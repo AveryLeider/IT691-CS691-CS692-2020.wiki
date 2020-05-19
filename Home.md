@@ -40,7 +40,9 @@
 
 - [View PDF](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Mobile_App_for_Public_Safety-draft-2.pdf)
 
-**Quantum Computing Architectures Affect Resulting Probabilistic Outputs**
+**Quantum Computing Architectures Affect Resulting Probabilistic Outputs - Team 4**
+
+- [PDF Download](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%204%20%20Quantum%20Computing%20and%20it%E2%80%99s%20Implementation_attempt_2020-05-07-16-37-08_Team_4_Quantum_Architecture_FinalDraft.pdf)
 
 **Security in SCADA Improved by Machine Learning and AI**
 
