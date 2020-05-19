@@ -22,6 +22,8 @@
 
 - [PDF Download](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%203%20%20Design%20Factors%20in%20SOHO%20served%20by%205G%20Dmark_attempt_2020-05-07-21-38-04_IT%20691%20Final%203D82F1797108D5D29089099EE56D1734.pdf)
 
+- [PDF Download](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%203%20%20Design%20Factors%20in%20SOHO%20served%20by%205G%20Dmark_attempt_2020-05-07-21-38-04_IT%20691%20final%2049B7AD203235834A7CBC0BD75F237555.pdf)
+
 **Quantum Computing Architectures Affect Resulting Probabilistic Outputs - Team 4**
 
 - [PDF Download](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%204%20%20Quantum%20Computing%20and%20it%E2%80%99s%20Implementation_attempt_2020-05-07-16-37-08_Team_4_Quantum_Architecture_FinalDraft.pdf)
@@ -45,8 +47,6 @@
 - [PDF Download](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%208%20%20Blockchain%20for%20the%20Music%20Industry_attempt_2020-05-07-01-40-18_Blockchain_for_the_Music_Industry_1.pdf)
 
 - [Mobile App](https://drive.google.com/file/d/1m9hQScAXKJrJjTJMD1XhVfQpAkxeyxk4/view?usp=sharing)
-
-- [PDF Download](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%203%20%20Design%20Factors%20in%20SOHO%20served%20by%205G%20Dmark_attempt_2020-05-07-21-38-04_IT%20691%20final%2049B7AD203235834A7CBC0BD75F237555.pdf)
 
 **Facebook Deepfakes Detection Challenge - Team 9**
 
