@@ -50,6 +50,8 @@
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Team%2006%20-%20Improving%20how%20Emergency%20Rooms%20in%20Haiti%20Handle%20Patients'%20Information/Final%20Technical%20Paper.pdf)
 
+- [Presentation](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Team%2006%20-%20Improving%20how%20Emergency%20Rooms%20in%20Haiti%20Handle%20Patients'%20Information/presentation.pptx)
+
 - [Drafts and Reports](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2006%20-%20Improving%20how%20Emergency%20Rooms%20in%20Haiti%20Handle%20Patients'%20Information/Drafts%20and%20Weekly%20Report)
 
 **Team 7** - Using AI Enabled Robotic Fish to Combat Environmental Waste
