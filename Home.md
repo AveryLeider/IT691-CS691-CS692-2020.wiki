@@ -46,6 +46,10 @@
 
 **Security in SCADA Improved by Machine Learning and AI - Team 5**
 
+- [Presentation](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%205%20%20Machine%20Learning%20for%20Information%20Assurance%20in%20SCADA%20Systems_attempt_2020-05-06-22-42-30_PPT%20-%20Capstone%20SCADA%20Group.pptx)
+
+- [PDF Download](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%205%20%20Machine%20Learning%20for%20Information%20Assurance%20in%20SCADA%20Systems_attempt_2020-05-06-22-4C6AF77F9D92124DAD9F80F9EA320E7B5.pdf)
+
 **Software Bug Triage using Machine Learning and Natural Language Processing**
 
 **Using AI Enabled Robotic Fish to Combat Environmental Waste**
