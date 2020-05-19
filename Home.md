@@ -12,7 +12,7 @@ Symbolic Sets
 
 <h3>Projects</h3>
 
-Adopting Blockchain in the Digital Music Industry
+<b>Adopting Blockchain in the Digital Music Industry</b>
 
 [PDF Download](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%208%20%20Blockchain%20for%20the%20Music%20Industry_attempt_2020-05-07-01-40-18_Blockchain_for_the_Music_Industry_1.pdf)
 
