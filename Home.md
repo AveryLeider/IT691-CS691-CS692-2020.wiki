@@ -36,7 +36,7 @@
 
 - [PDF Download](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%206%20%20INFOSEC%20AI%20Accelerators%20for%20Haiti_attempt_2020-05-07-21-04-05_Improving%20how%20Emerge4253DDCC56C189C6270DE36D7FFE3C13.docx)
 
-**Public Safety Mobile App**
+**Public Safety Mobile App - Team 11**
 
 - [View PDF](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Mobile_App_for_Public_Safety-draft-2.pdf)
 
