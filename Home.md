@@ -38,7 +38,7 @@
 
 **Public Safety Mobile App**
 
-[View PDF](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Mobile_App_for_Public_Safety-draft-2.pdf)
+- [View PDF](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Mobile_App_for_Public_Safety-draft-2.pdf)
 
 **Quantum Computing Architectures Affect Resulting Probabilistic Outputs**
 
