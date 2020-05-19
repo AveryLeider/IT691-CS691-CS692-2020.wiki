@@ -12,7 +12,7 @@ Symbolic Sets
 
 <h3>Projects</h3>
 
-[Adopting Blockchain in the Digital Music Industry](Final Technical Paper._Team 8  Blockchain for the Music Industry_attempt_2020-05-07-01-40-18_Blockchain_for_the_Music_Industry_1.pdf)
+Adopting Blockchain in the Digital Music Industry
 
 Design Factors of 5G and Innovations to the Medical Field
 
