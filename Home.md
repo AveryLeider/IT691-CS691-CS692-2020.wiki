@@ -28,7 +28,7 @@ Design Factors of 5G and Innovations to the Medical Field - **Team 3**
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2003%20-%20Design%20Factors%20of%205G%20and%20Innovations%20to%20the%20Medical%20Field/Final%20Technical%20Paper.pdf)
 
-- [Drafts & Weekly Reports](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2003%20-%20Design%20Factors%20of%205G%20and%20Innovations%20to%20the%20Medical%20Field/Drafts%20and%20Weekly%20Reports)
+- [Drafts & Reports](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2003%20-%20Design%20Factors%20of%205G%20and%20Innovations%20to%20the%20Medical%20Field/Drafts%20and%20Weekly%20Reports)
 
 Quantum Computing Architectures Affect Resulting Probabilistic Outputs - **Team 4**
 
@@ -46,7 +46,9 @@ Security in SCADA Improved by Machine Learning and AI - **Team 5**
 
 Improving how Emergency Rooms in Haiti Handle Patients' Information - **Team 6**
 
-- [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%206%20%20INFOSEC%20AI%20Accelerators%20for%20Haiti_attempt_2020-05-07-21-04-05_Improving%20how%20Emerge4253DDCC56C189C6270DE36D7FFE3C13.docx)
+- [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Team%2006%20-%20Improving%20how%20Emergency%20Rooms%20in%20Haiti%20Handle%20Patients'%20Information/Final%20Technical%20Paper.docx)
+
+- [Drafts and Reports](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2006%20-%20Improving%20how%20Emergency%20Rooms%20in%20Haiti%20Handle%20Patients'%20Information/Drafts%20and%20Weekly%20Report)
 
 Using AI Enabled Robotic Fish to Combat Environmental Waste - **Team 7**
 
