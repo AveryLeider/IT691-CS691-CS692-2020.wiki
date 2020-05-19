@@ -52,7 +52,9 @@ Improving how Emergency Rooms in Haiti Handle Patients' Information - **Team 6**
 
 Using AI Enabled Robotic Fish to Combat Environmental Waste - **Team 7**
 
-- [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%207%20%20Artificial%20Intelligence%20for%20Robot%20Fish_attempt_2020-05-07-08-53-41_Final%20Draft%20-%20AI%20for%20Robot%20Fish%20-%20Team%207.pdf)
+- [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2007%20-%20Using%20AI%20Enabled%20Robotic%20Fish%20to%20Combat%20Environmental%20Waste/Final%20Technical%20Paper.pdf)
+
+- [Drafts](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2007%20-%20Using%20AI%20Enabled%20Robotic%20Fish%20to%20Combat%20Environmental%20Waste/Drafts)
 
 Adopting Blockchain in the Digital Music Industry - **Team 8**
 
