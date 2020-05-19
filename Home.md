@@ -38,7 +38,9 @@ Irwin Narayan, Vinod Antony, Guy Butler, Adrian Johnson, Charles C. Tappert and 
 
 - [Drafts & Reports](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2003%20-%20Design%20Factors%20of%205G%20and%20Innovations%20to%20the%20Medical%20Field/Drafts%20and%20Weekly%20Reports)
 
-**Team 4** - Quantum Computing Architectures Affect Resulting Probabilistic Outputs
+**Team 4 - Quantum Computing Architectures Affect Resulting Probabilistic Outputs**
+
+Ashish Kumar, Paula Medina, Lewis Westfall, Avery Leider, and Charles C. Tappert
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2004%20-%20Quantum%20Computing%20Architectures%20Affect%20Resulting%20Probabilistic%20Outputs/Final%20Technical%20Paper.pdf)
 
