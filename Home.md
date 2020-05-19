@@ -14,6 +14,8 @@ Paula Medina, Maurice Karnaugh, Charles C. Tappert and Avery Leider
 
 - [Drafts and Feedback](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2002%20-%20Symbolic%20Sets/Drafts%20and%20Feedback)
 
+
+
 ## CS692
 
 ### Projects
