@@ -50,6 +50,8 @@
 
 - [PDF Download](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%205%20%20Machine%20Learning%20for%20Information%20Assurance%20in%20SCADA%20Systems_attempt_2020-05-06-22-4C6AF77F9D92124DAD9F80F9EA320E7B5.pdf)
 
-**Software Bug Triage using Machine Learning and Natural Language Processing**
+**Software Bug Triage using Machine Learning and Natural Language Processing - Team 1**
+
+- [PDF Download](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%201%20%20Machine%20Learning%20in%20Bug%20Triage_attempt_2020-05-07-09-46-23_Bug_Triage_with_Natural_Language_Processing.pdf)
 
 **Using AI Enabled Robotic Fish to Combat Environmental Waste**
