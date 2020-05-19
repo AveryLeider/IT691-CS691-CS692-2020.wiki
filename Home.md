@@ -44,7 +44,7 @@
 
 - [PDF Download](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%204%20%20Quantum%20Computing%20and%20it%E2%80%99s%20Implementation_attempt_2020-05-07-16-37-08_Team_4_Quantum_Architecture_FinalDraft.pdf)
 
-**Security in SCADA Improved by Machine Learning and AI**
+**Security in SCADA Improved by Machine Learning and AI - Team 5**
 
 **Software Bug Triage using Machine Learning and Natural Language Processing**
 
