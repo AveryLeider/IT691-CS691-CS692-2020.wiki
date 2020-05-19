@@ -1,6 +1,6 @@
 <b>Welcome to the CS691-CS692-2020 wiki!</b>
 
-# Courses
+# Courses - Spring 2020
 
 ## CS691
 
