@@ -60,7 +60,7 @@ Adopting Blockchain in the Digital Music Industry - **Team 8**
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2008%20-%20Adopting%20Blockchain%20in%20the%20Digital%20Music%20Industry/Final%20Technical%20Paper.pdf)
 
-- [Wire frame](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Team%2008%20-%20Adopting%20Blockchain%20in%20the%20Digital%20Music%20Industry/Wireframe.jpeg)
+- [Wireframe](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Team%2008%20-%20Adopting%20Blockchain%20in%20the%20Digital%20Music%20Industry/Wireframe.jpeg)
 
 - [Mobile App](https://drive.google.com/file/d/1m9hQScAXKJrJjTJMD1XhVfQpAkxeyxk4/view?usp=sharing)
 
