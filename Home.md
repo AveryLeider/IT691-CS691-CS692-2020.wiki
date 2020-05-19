@@ -2,5 +2,5 @@
 
 <h2>Courses</h2>
 
-CS691
+[CS691](/wiki/CS691)
 CS692
