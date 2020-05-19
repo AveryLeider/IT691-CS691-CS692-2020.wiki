@@ -24,9 +24,11 @@ Software Bug Triage using Machine Learning and Natural Language Processing - **T
 
 Design Factors of 5G and Innovations to the Medical Field - **Team 3**
 
-- [Presentation](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%203%20%20Design%20Factors%20in%20SOHO%20served%20by%205G%20Dmark_attempt_2020-05-07-21-38-04_IT%20691%20Final%203D82F1797108D5D29089099EE56D1734.pdf)
+- [Presentation](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2003%20-%20Design%20Factors%20of%205G%20and%20Innovations%20to%20the%20Medical%20Field/Presentation.pdf)
 
-- [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%203%20%20Design%20Factors%20in%20SOHO%20served%20by%205G%20Dmark_attempt_2020-05-07-21-38-04_IT%20691%20final%2049B7AD203235834A7CBC0BD75F237555.pdf)
+- [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2003%20-%20Design%20Factors%20of%205G%20and%20Innovations%20to%20the%20Medical%20Field/Final%20Technical%20Paper.pdf)
+
+- [Drafts & Weekly Reports](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2003%20-%20Design%20Factors%20of%205G%20and%20Innovations%20to%20the%20Medical%20Field/Drafts%20and%20Weekly%20Reports)
 
 Quantum Computing Architectures Affect Resulting Probabilistic Outputs - **Team 4**
 
