@@ -48,7 +48,10 @@ Ashish Kumar, Paula Medina, Lewis Westfall, Avery Leider, and Charles C. Tappert
 
 - [Drafts](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2004%20-%20Quantum%20Computing%20Architectures%20Affect%20Resulting%20Probabilistic%20Outputs/Drafts)
 
-**Team 5** - Security in SCADA Improved by Machine Learning and AI
+**Team 5 - Security in SCADA Improved by Machine Learning and AI**
+
+Richard Alcalde, Peter Bayiokos, Constanza Cabrera-Mendoza, Sabrin Kaur Guron,
+Wildenslo Osias, Charles C. Tappert and Avery Leider
 
 - [Presentation](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Team%2005%20-%20Security%20in%20SCADA%20Improved%20by%20Machine%20Learning%20and%20AI/Presentation.pptx)
 
