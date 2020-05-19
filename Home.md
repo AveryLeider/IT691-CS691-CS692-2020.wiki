@@ -68,9 +68,11 @@ Adopting Blockchain in the Digital Music Industry - **Team 8**
 
 Facebook Deepfakes Detection Challenge - **Team 9**
 
-- [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%209%20%20Deepfakes%20Detection%20Challenge_attempt_2020-05-07-08-52-52_Deepfakes.pdf)
+- [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2009%20-%20Facebook%20Deepfakes%20Detection%20Challenge/Final%20Technical%20Paper.pdf)
 
-- [Presentation](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%209%20%20Deepfakes%20Detection%20Challenge_attempt_2020-05-07-08-52-52_deepfakes%20presentationfinal%20.pptx)
+- [Presentation](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Team%2009%20-%20Facebook%20Deepfakes%20Detection%20Challenge/Presentation.pptx)
+
+- [Drafts + Files](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2009%20-%20Facebook%20Deepfakes%20Detection%20Challenge/Drafts%20and%20Files)
 
 Public Safety Mobile App - **Team 11**
 
