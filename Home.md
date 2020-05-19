@@ -16,7 +16,9 @@ Symbolic Sets - **Team 2**
 
 Software Bug Triage using Machine Learning and Natural Language Processing - **Team 1**
 
-- [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Final%20Technical%20Paper._Team%201%20%20Machine%20Learning%20in%20Bug%20Triage_attempt_2020-05-07-09-46-23_Bug_Triage_with_Natural_Language_Processing.pdf)
+- [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Team%2001%20-%20Software%20Bug%20Triage%20using%20Machine%20Learning%20and%20Natural%20Language%20Processing/Final%20Technical%20Paper.pdf)
+
+- [Drafts and Feedback](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2001%20-%20Software%20Bug%20Triage%20using%20Machine%20Learning%20and%20Natural%20Language%20Processing/Drafts%20and%20Feedback)
 
 Design Factors of 5G and Innovations to the Medical Field - **Team 3**
 
