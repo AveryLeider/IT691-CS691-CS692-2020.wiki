@@ -14,7 +14,7 @@ Paula Medina, Maurice Karnaugh, Charles C. Tappert and Avery Leider
 
 ## CS692
 
-**Team 1 - Software Bug Triage using Machine Learning and Natural Language Processing**
+### **Team 1 - Software Bug Triage using Machine Learning and Natural Language Processing**
 
 Frank Russo, Ramya Raju, Carlo Clarke, Ning Yang, Anthony Escalona, Charles C. Tappert and Avery Leider
 
@@ -24,7 +24,7 @@ Frank Russo, Ramya Raju, Carlo Clarke, Ning Yang, Anthony Escalona, Charles C. T
 
 - [Drafts](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2001%20-%20Software%20Bug%20Triage%20using%20Machine%20Learning%20and%20Natural%20Language%20Processing/Drafts)
 
-**Team 3 - Design Factors of 5G and Innovations to the Medical Field**
+### **Team 3 - Design Factors of 5G and Innovations to the Medical Field**
 
 Irwin Narayan, Vinod Antony, Guy Butler, Adrian Johnson, Charles C. Tappert and Avery Leider
 
@@ -34,7 +34,7 @@ Irwin Narayan, Vinod Antony, Guy Butler, Adrian Johnson, Charles C. Tappert and 
 
 - [Drafts & Reports](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2003%20-%20Design%20Factors%20of%205G%20and%20Innovations%20to%20the%20Medical%20Field/Drafts%20and%20Weekly%20Reports)
 
-**Team 4 - Quantum Computing Architectures Affect Resulting Probabilistic Outputs**
+### **Team 4 - Quantum Computing Architectures Affect Resulting Probabilistic Outputs**
 
 Ashish Kumar, Paula Medina, Lewis Westfall, Avery Leider, and Charles C. Tappert
 
@@ -44,7 +44,7 @@ Ashish Kumar, Paula Medina, Lewis Westfall, Avery Leider, and Charles C. Tappert
 
 - [Drafts](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2004%20-%20Quantum%20Computing%20Architectures%20Affect%20Resulting%20Probabilistic%20Outputs/Drafts)
 
-**Team 5 - Security in SCADA Improved by Machine Learning and AI**
+### **Team 5 - Security in SCADA Improved by Machine Learning and AI**
 
 Richard Alcalde, Peter Bayiokos, Constanza Cabrera-Mendoza, Sabrin Kaur Guron,
 Wildenslo Osias, Charles C. Tappert and Avery Leider
@@ -55,7 +55,7 @@ Wildenslo Osias, Charles C. Tappert and Avery Leider
 
 - [Drafts and Files](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2005%20-%20Security%20in%20SCADA%20Improved%20by%20Machine%20Learning%20and%20AI/Drafts%20and%20Files)
 
-**Team 6 - Improving how Emergency Rooms in Haiti Handle Patients' Information**
+### **Team 6 - Improving how Emergency Rooms in Haiti Handle Patients' Information**
 
 Ruth Vincent, Luc Celestin
 
@@ -65,7 +65,7 @@ Ruth Vincent, Luc Celestin
 
 - [Drafts and Reports](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2006%20-%20Improving%20how%20Emergency%20Rooms%20in%20Haiti%20Handle%20Patients'%20Information/Drafts%20and%20Weekly%20Report)
 
-**Team 7 - Using AI Enabled Robotic Fish to Combat Environmental Waste**
+### **Team 7 - Using AI Enabled Robotic Fish to Combat Environmental Waste**
 
 Matthew R. Ganis, Matthew Crespo, Matt Brown, Vineetha Alluri, Robert Consigliere, Janaya Cooper, Avery Leider and Charles C. Tappert
 
@@ -73,7 +73,7 @@ Matthew R. Ganis, Matthew Crespo, Matt Brown, Vineetha Alluri, Robert Consiglier
 
 - [Drafts](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2007%20-%20Using%20AI%20Enabled%20Robotic%20Fish%20to%20Combat%20Environmental%20Waste/Drafts)
 
-**Team 8 - Adopting Blockchain in the Digital Music Industry**
+### **Team 8 - Adopting Blockchain in the Digital Music Industry**
 
 Pablo Blanco, Andi Maroge, Joe Porter, Avery Leider and Charles C. Tappert
 
@@ -87,7 +87,7 @@ Pablo Blanco, Andi Maroge, Joe Porter, Avery Leider and Charles C. Tappert
 
 - [Drafts](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2008%20-%20Adopting%20Blockchain%20in%20the%20Digital%20Music%20Industry/Drafts)
 
-**Team 9 - Facebook Deepfakes Detection Challenge**
+### **Team 9 - Facebook Deepfakes Detection Challenge**
 
 Michael Leonardi, Ashutosh Misar, Sivakumar G. Pillai, Avery Leider, Charles Tappert
 
@@ -97,7 +97,7 @@ Michael Leonardi, Ashutosh Misar, Sivakumar G. Pillai, Avery Leider, Charles Tap
 
 - [Drafts + Files](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2009%20-%20Facebook%20Deepfakes%20Detection%20Challenge/Drafts%20and%20Files)
 
-**Team 11 - Public Safety Mobile App**
+### **Team 11 - Public Safety Mobile App**
 
 Dayanand Dyawarashetty, Karishma Saini, Jorgelina Alba, Danny Squicciarini, Charles C Tappert and Avery M. Leider
 
