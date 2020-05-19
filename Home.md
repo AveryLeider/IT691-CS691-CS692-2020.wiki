@@ -6,7 +6,7 @@
 
 <h3>Projects</h3>
 
-<h4>Symbolic Sets</h3>
+Symbolic Sets
 
 <h2>CS692</h2>
 
