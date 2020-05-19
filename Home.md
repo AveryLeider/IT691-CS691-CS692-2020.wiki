@@ -6,7 +6,7 @@
 
 <h3>Projects</h3>
 
-Symbolic Sets
+**Symbolic Sets**
 
 <h2>CS692</h2>
 
@@ -34,6 +34,6 @@ Symbolic Sets
 
 **Security in SCADA Improved by Machine Learning and AI**
 
-Software Bug Triage using Machine Learning and Natural Language Processing
+**Software Bug Triage using Machine Learning and Natural Language Processing**
 
-Using AI Enabled Robotic Fish to Combat Environmental Waste
+**Using AI Enabled Robotic Fish to Combat Environmental Waste**
