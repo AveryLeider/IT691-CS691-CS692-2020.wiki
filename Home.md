@@ -66,7 +66,7 @@
 
 - [Drafts](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2008%20-%20Adopting%20Blockchain%20in%20the%20Digital%20Music%20Industry/Drafts)
 
-**Team 9** Facebook Deepfakes Detection Challenge
+**Team 9** - Facebook Deepfakes Detection Challenge
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2009%20-%20Facebook%20Deepfakes%20Detection%20Challenge/Final%20Technical%20Paper.pdf)
 
@@ -74,7 +74,7 @@
 
 - [Drafts + Files](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2009%20-%20Facebook%20Deepfakes%20Detection%20Challenge/Drafts%20and%20Files)
 
-**Team 11** Public Safety Mobile App
+**Team 11** - Public Safety Mobile App
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2011%20-%20Public%20Safety%20Mobile%20App/Final%20Technical%20Paper.pdf)
 
