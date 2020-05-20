@@ -1,15 +1,15 @@
 [Calendar](#calendar)
-***
+
 [Templates](#templates)
-***
+
 [Course CS691](#cs691)
-***
+
 [Team 2](#team-2---symbolic-set-theory-for-scientists)
-***
+
 [Course CS692](#cs692)
-***
+
 [Team 1](#team-1---software-bug-triage-using-machine-learning-and-natural-language-processing)
-***
+
 [Team 3](#team-3---design-factors-of-5g-and-innovations-to-the-medical-field)
 
 [Team 4](#team-4---quantum-computing-architectures-affect-resulting-probabilistic-outputs)
