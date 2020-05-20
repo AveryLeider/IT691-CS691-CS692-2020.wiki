@@ -1,4 +1,4 @@
-## Welcome to the IT691-CS691-CS692-2020 wiki!
+<pre>## Welcome to the IT691-CS691-CS692-2020 wiki!
 
 # Calendar
 
@@ -177,7 +177,6 @@ Dayanand Dyawarashetty (IT691), [Karishma Saini](http://linkedin.com/in/karishma
 ### Brain Signal Authentication for Human-Computer Interaction in Virtual Reality
 
 **Sonal Savaliya, CS 692**
-
 **Leonard Marino, CS 691**
 
 > [![Data Integrity Model for Environmental Sensing](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/sonal-692.jpg?raw=true)](https://ieeexplore.ieee.org/abstract/document/8919581)
@@ -205,3 +204,4 @@ Dayanand Dyawarashetty (IT691), [Karishma Saini](http://linkedin.com/in/karishma
 - [Scrum Primer](http://www.scrumprimer.org/)
 
 - [Pair Programming](https://collaboration.csc.ncsu.edu/laurie/Papers/Kindergarten.PDF)
+</pre>
