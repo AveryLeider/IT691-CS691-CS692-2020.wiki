@@ -2,7 +2,7 @@
 
 # Calendar
 
-[![IT691-CS691-CS692-Calendar 2020]](https://raw.githubusercontent.com/AveryLeider/IT691-CS691-CS692-2020/master/calendar.jpg)
+[![IT691-CS691-CS692-Calendar 2020](https://raw.githubusercontent.com/AveryLeider/IT691-CS691-CS692-2020/master/calendar.jpg)](https://raw.githubusercontent.com/AveryLeider/IT691-CS691-CS692-2020/master/calendar.jpg)
 
 # Templates
 
