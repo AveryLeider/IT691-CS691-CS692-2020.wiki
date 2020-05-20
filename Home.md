@@ -135,7 +135,7 @@ Poorva P. Shelke, CS 692<br />
 
 ### Quantum Computer Search Algorithms: Can We Outperform the Classical Search Algorithms?
 
-**Sadida Siddiqui, CS 692**<br />
+Sadida Siddiqui, CS 692<br />
 
 > [![Data Integrity Model for Environmental Sensing](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/sadida-692.jpg?raw=true)](https://link.springer.com/chapter/10.1007/978-3-030-32520-6_34)
 
@@ -143,8 +143,8 @@ Poorva P. Shelke, CS 692<br />
 
 ### Cryptography in Quantum Computing
 
-**Florent Chehwan, CS 692**<br />
-**Cindy Rodriguez, CS 692**<br />
+Florent Chehwan, CS 692<br />
+Cindy Rodriguez, CS 692<br />
 
 > [![Data Integrity Model for Environmental Sensing](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/florent-692.jpg?raw=true)](https://link.springer.com/chapter/10.1007/978-3-030-32520-6_30)
 
@@ -152,8 +152,8 @@ Poorva P. Shelke, CS 692<br />
 
 ### Machine Learning Analysis of Mortgage Credit Risk
 
-**Jennifer Woodbury, CS 692**<br />
-**Nikhil Dikshit, CS 692**<br />
+Jennifer Woodbury, CS 692<br />
+Nikhil Dikshit, CS 692<br />
 
 > [![Data Integrity Model for Environmental Sensing](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/dikshit-692.jpg?raw=true)](https://link.springer.com/chapter/10.1007/978-3-030-32520-6_10)
 
@@ -161,9 +161,9 @@ Poorva P. Shelke, CS 692<br />
 
 ### Index of Difficulty Measurement for Handedness with Biometric Authentication
 
-**Sadida Siddiqui, CS 691**<br />
-**Aditee Verma, CS 692**<br />
-**Tarik McLean, CS 692**<br />
+Sadida Siddiqui, CS 691<br />
+Aditee Verma, CS 692<br />
+Tarik McLean, CS 692<br />
 
 > [![Data Integrity Model for Environmental Sensing](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/sadida-691.jpg?raw=true)](https://books.google.com/books?hl=en&lr=&id=ss2wDwAAQBAJ&oi=fnd&pg=PA413&ots=oFXWTRvKhp&sig=S0rmRlEyM0wvAuJYuguQEoYwsMU#v=onepage&q&f=false)
 
@@ -171,8 +171,8 @@ Poorva P. Shelke, CS 692<br />
 
 ### Brain Signal Authentication for Human-Computer Interaction in Virtual Reality
 
-**Sonal Savaliya, CS 692**<br />
-**Leonard Marino, CS 691**<br />
+Sonal Savaliya, CS 692<br />
+Leonard Marino, CS 691<br />
 
 > [![Data Integrity Model for Environmental Sensing](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/sonal-692.jpg?raw=true)](https://ieeexplore.ieee.org/abstract/document/8919581)
 
@@ -180,7 +180,7 @@ Poorva P. Shelke, CS 692<br />
 
 ### Student User Experience with the IBM QISKit Quantum Computing Interface
 
-**Preeti Dalvi, CS 692**<br />
+Preeti Dalvi, CS 692<br />
 
 > [![Data Integrity Model for Environmental Sensing](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/preeti-692.jpg?raw=true)](https://link.springer.com/chapter/10.1007/978-3-030-12385-7_41)
 
