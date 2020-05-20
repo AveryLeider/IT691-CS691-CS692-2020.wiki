@@ -36,7 +36,7 @@ Paula Medina, CS691, [Maurice Karnaugh](https://en.wikipedia.org/wiki/Maurice_Ka
 
 ### **Team 4 - Quantum Computing Architectures Affect Resulting Probabilistic Outputs**
 
-Ashish Kumar, Paula Medina, Lewis Westfall, Avery Leider, and Charles C. Tappert
+[Ashish Kumar](http://linkedin.com/in/ashish-kumar25) (CS692), Paula Medina (CS691), Lewis Westfall, Avery Leider, and Charles C. Tappert
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2004%20-%20Quantum%20Computing%20Architectures%20Affect%20Resulting%20Probabilistic%20Outputs/Final%20Technical%20Paper.pdf)
 
@@ -46,8 +46,7 @@ Ashish Kumar, Paula Medina, Lewis Westfall, Avery Leider, and Charles C. Tappert
 
 ### **Team 5 - Security in SCADA Improved by Machine Learning and AI**
 
-Richard Alcalde, Peter Bayiokos, Constanza Cabrera-Mendoza, Sabrin Kaur Guron,
-Wildenslo Osias, Charles C. Tappert and Avery Leider
+Richard Alcalde, [Peter Bayiokos](http://linkedin.com/in/peter-bayiokos-9b4a18107) (IT691), [Constanza Cabrera-Mendoza](http://linkedin.com/in/constanzacm) (IT691), [Sabrin Kaur Guron](http://linkedin.com/in/sabrin-guron-2862071a2) (IT691), [Wildenslo Osias](http://linkedin.com/in/wildenslo-osias-18848264) (CS692), Charles C. Tappert and Avery Leider
 
 - [Presentation](https://github.com/AveryLeider/CS691-CS692-2020/raw/master/Team%2005%20-%20Security%20in%20SCADA%20Improved%20by%20Machine%20Learning%20and%20AI/Presentation.pptx)
 
@@ -57,7 +56,7 @@ Wildenslo Osias, Charles C. Tappert and Avery Leider
 
 ### **Team 6 - Improving how Emergency Rooms in Haiti Handle Patients' Information**
 
-Ruth Vincent, Luc Celestin
+[Ruth Vincent](http://linkedin.com/in/ruth-vincent-2450a5169) (IT691), [Luc Celestin](http://linkedin.com/in/luc-celestin) (CS692)
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2006%20-%20Improving%20how%20Emergency%20Rooms%20in%20Haiti%20Handle%20Patients'%20Information/Final%20Technical%20Paper.pdf)
 
@@ -67,7 +66,7 @@ Ruth Vincent, Luc Celestin
 
 ### **Team 7 - Using AI Enabled Robotic Fish to Combat Environmental Waste**
 
-Matthew R. Ganis, Matthew Crespo, Matt Brown, Vineetha Alluri, Robert Consigliere, Janaya Cooper, Avery Leider and Charles C. Tappert
+[Matthew Crespo](http://linkedin.com/in/matthew-crespo-48b665159) (IT691), [Matt Brown](http://linkedin.com/in/matthewbrown7) (CS692), [Vineetha Alluri](http://linkedin.com/in/vineetha-alluri) (CS692), [Robert Consigliere](http://linkedin.com/in/robertjconsigliere) (CS692), [Janaya Cooper](linkedin.com/in/janaya-cooper) (IT691), [Matthew R. Ganis](https://scholar.google.com/citations?hl=en&user=jBJCg-IAAAAJ&view_op=list_works&sortby=pubdate), Avery Leider and Charles C. Tappert
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2007%20-%20Using%20AI%20Enabled%20Robotic%20Fish%20to%20Combat%20Environmental%20Waste/Final%20Technical%20Paper.pdf)
 
