@@ -64,6 +64,8 @@ Richard Alcalde, [Peter Bayiokos](http://linkedin.com/in/peter-bayiokos-9b4a1810
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2005%20-%20Security%20in%20SCADA%20Improved%20by%20Machine%20Learning%20and%20AI/Final%20Technical%20Paper.pdf)
 
+- [Video](https://drive.google.com/file/d/1zeV_4eiOLn4xX3L4Oq6kpashMfNg44V3/view?usp=sharing)
+
 - [Drafts and Files](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2005%20-%20Security%20in%20SCADA%20Improved%20by%20Machine%20Learning%20and%20AI/Drafts%20and%20Files)
 
 ### **Team 6 - Improving how Emergency Rooms in Haiti Handle Patients' Information**
