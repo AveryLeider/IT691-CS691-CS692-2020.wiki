@@ -26,7 +26,7 @@ Paula Medina (CS691), [Maurice Karnaugh](https://en.wikipedia.org/wiki/Maurice_K
 
 ### **Team 3 - Design Factors of 5G and Innovations to the Medical Field**
 
-[Irwin Narayan](http://linkedin.com/in/irwin-narayan) (IT691), [Vinod Antony](http://linkedin.com/in/vinod-antony-9b58181a7) (IT691), [Guy Butler](linkedin.com/in/guy-butler-a16744b3) (IT691), Adrian Johnson (IT691), Charles C. Tappert and Avery Leider
+[Irwin Narayan](http://linkedin.com/in/irwin-narayan) (IT691), [Vinod Antony](http://linkedin.com/in/vinod-antony-9b58181a7) (IT691), [Guy Butler](http://linkedin.com/in/guy-butler-a16744b3) (IT691), Adrian Johnson (IT691), Charles C. Tappert and Avery Leider
 
 - [Presentation](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2003%20-%20Design%20Factors%20of%205G%20and%20Innovations%20to%20the%20Medical%20Field/Presentation.pdf)
 
@@ -66,7 +66,7 @@ Richard Alcalde, [Peter Bayiokos](http://linkedin.com/in/peter-bayiokos-9b4a1810
 
 ### **Team 7 - Using AI Enabled Robotic Fish to Combat Environmental Waste**
 
-[Matthew Crespo](http://linkedin.com/in/matthew-crespo-48b665159) (IT691), [Matt Brown](http://linkedin.com/in/matthewbrown7) (CS692), [Vineetha Alluri](http://linkedin.com/in/vineetha-alluri) (CS692), [Robert Consigliere](http://linkedin.com/in/robertjconsigliere) (CS692), [Janaya Cooper](linkedin.com/in/janaya-cooper) (IT691), [Matthew R. Ganis](https://scholar.google.com/citations?hl=en&user=jBJCg-IAAAAJ&view_op=list_works&sortby=pubdate), Avery Leider and Charles C. Tappert
+[Matthew Crespo](http://linkedin.com/in/matthew-crespo-48b665159) (IT691), [Matt Brown](http://linkedin.com/in/matthewbrown7) (CS692), [Vineetha Alluri](http://linkedin.com/in/vineetha-alluri) (CS692), [Robert Consigliere](http://linkedin.com/in/robertjconsigliere) (CS692), [Janaya Cooper](http://linkedin.com/in/janaya-cooper) (IT691), [Matthew R. Ganis](https://scholar.google.com/citations?hl=en&user=jBJCg-IAAAAJ&view_op=list_works&sortby=pubdate), Avery Leider and Charles C. Tappert
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2007%20-%20Using%20AI%20Enabled%20Robotic%20Fish%20to%20Combat%20Environmental%20Waste/Final%20Technical%20Paper.pdf)
 
@@ -74,7 +74,7 @@ Richard Alcalde, [Peter Bayiokos](http://linkedin.com/in/peter-bayiokos-9b4a1810
 
 ### **Team 8 - Adopting Blockchain in the Digital Music Industry**
 
-[Pablo Blanco](http://linkedin.com/in/pablo-blanco-9a02021a2) (IT691), [Andi Maroge](linkedin.com/in/andi-maroge-35550376) (IT691), [Joe Porter](linkedin.com/in/joe-porter-50b1301), Avery Leider and Charles C. Tappert
+[Pablo Blanco](http://linkedin.com/in/pablo-blanco-9a02021a2) (IT691), [Andi Maroge](http://linkedin.com/in/andi-maroge-35550376) (IT691), [Joe Porter](http://linkedin.com/in/joe-porter-50b1301), Avery Leider and Charles C. Tappert
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2008%20-%20Adopting%20Blockchain%20in%20the%20Digital%20Music%20Industry/Final%20Technical%20Paper.pdf)
 
@@ -88,7 +88,7 @@ Richard Alcalde, [Peter Bayiokos](http://linkedin.com/in/peter-bayiokos-9b4a1810
 
 ### **Team 9 - Facebook Deepfakes Detection Challenge**
 
-[Michael Leonardi](linkedin.com/in/michael-leonardi) (IT691), [Ashutosh Misar](linkedin.com/in/ashutoshmisar) (CS692), [Sivakumar G. Pillai](linkedin.com/in/sivagp), Avery Leider, Charles Tappert
+[Michael Leonardi](http://linkedin.com/in/michael-leonardi) (IT691), [Ashutosh Misar](http://linkedin.com/in/ashutoshmisar) (CS692), [Sivakumar G. Pillai](http://linkedin.com/in/sivagp), Avery Leider, Charles Tappert
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2009%20-%20Facebook%20Deepfakes%20Detection%20Challenge/Final%20Technical%20Paper.pdf)
 
@@ -98,7 +98,7 @@ Richard Alcalde, [Peter Bayiokos](http://linkedin.com/in/peter-bayiokos-9b4a1810
 
 ### **Team 11 - Public Safety Mobile App**
 
-Dayanand Dyawarashetty (IT691), [Karishma Saini](linkedin.com/in/karishma-saini) (IT691), [Jorgelina Alba](linkedin.com/in/jorgelina-alba-5595ba121) (IT691), Danny Squicciarini (IT691), Charles C Tappert and Avery M. Leider
+Dayanand Dyawarashetty (IT691), [Karishma Saini](http://linkedin.com/in/karishma-saini) (IT691), [Jorgelina Alba](http://linkedin.com/in/jorgelina-alba-5595ba121) (IT691), Danny Squicciarini (IT691), Charles C Tappert and Avery M. Leider
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2011%20-%20Public%20Safety%20Mobile%20App/Final%20Technical%20Paper.pdf)
 
