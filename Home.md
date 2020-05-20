@@ -188,7 +188,7 @@ Preeti Dalvi, CS 692<br />
 
 ## Projects Previous to 2019
 
-[Previous Projects](http://www.csis.pace.edu/~ctappert/previous.htm)
+- [Previous Projects](http://www.csis.pace.edu/~ctappert/previous.htm)
 
 # References
 
