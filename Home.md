@@ -129,6 +129,10 @@ Poorva P. Shelke, CS 692
 
 Data Integrity Model for Environmental Sensing
 
+[![Data Integrity Model for Environmental Sensing](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/leanne-692.jpg?raw=true)](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/leanne-692.jpg?raw=true)
+
+[![IT691-CS691-CS692-Calendar 2020](https://raw.githubusercontent.com/AveryLeider/IT691-CS691-CS692-2020/master/calendar.jpg)](https://raw.githubusercontent.com/AveryLeider/IT691-CS691-CS692-2020/master/calendar.jpg)
+
 ## Projects Previous to 2019
 
 [Previous Projects](http://www.csis.pace.edu/~ctappert/previous.htm)
