@@ -6,7 +6,7 @@
 
 # Templates
 
-- [Project Deliverables](https://drive.google.com/open?id=1IEXHSNDe76sSCAaDzdnwAhlY1Wf3OvFa)
+- [Project Deliverables](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/Project%20Deliverables.pdf)
 
 # Courses - Spring 2020
 
