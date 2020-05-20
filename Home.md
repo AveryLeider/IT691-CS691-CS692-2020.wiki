@@ -1,4 +1,4 @@
-<b>Welcome to the IT691-CS691-CS692-2020 wiki!</b>
+# Welcome to the IT691-CS691-CS692-2020 wiki!
 
 ## Calendar
 
