@@ -124,10 +124,10 @@ Dayanand Dyawarashetty (IT691), [Karishma Saini](http://linkedin.com/in/karishma
 
 # References
 
-* Process
+**Process**
 
-- * [XP Game](http://www.agilebelgium.be/xpgame/)
+- [XP Game](http://www.agilebelgium.be/xpgame/)
 
-- * [Scrum Primer](http://www.scrumprimer.org/)
+- [Scrum Primer](http://www.scrumprimer.org/)
 
-- * [Pair Programming](https://collaboration.csc.ncsu.edu/laurie/Papers/Kindergarten.PDF)
+- [Pair Programming](https://collaboration.csc.ncsu.edu/laurie/Papers/Kindergarten.PDF)
