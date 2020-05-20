@@ -120,4 +120,14 @@ Dayanand Dyawarashetty (IT691), [Karishma Saini](http://linkedin.com/in/karishma
 
 - [Drafts and Reports](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2011%20-%20Public%20Safety%20Mobile%20App/Drafts%20and%20Reports)
 
+# Projects of Previous Years
 
+# References
+
+* Process
+
+- [XP Game](http://www.agilebelgium.be/xpgame/)
+
+- [Scrum Primer](http://www.scrumprimer.org/)
+
+- [Pair Programming](https://collaboration.csc.ncsu.edu/laurie/Papers/Kindergarten.PDF)
