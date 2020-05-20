@@ -1,5 +1,7 @@
 <b>Welcome to the IT691-CS691-CS692-2020 wiki!</b>
 
+Calendar
+
 # Courses - Spring 2020
 
 ## CS691
