@@ -6,7 +6,7 @@
 
 ### **Team 2 - Symbolic Set Theory For Scientists**
 
-Paula Medina, Maurice Karnaugh, Charles C. Tappert and Avery Leider
+Paula Medina, CS691, [Maurice Karnaugh](https://en.wikipedia.org/wiki/Maurice_Karnaugh), [Charles C. Tappert](https://scholar.google.com/citations?hl=en&user=6GOycGUAAAAJ&view_op=list_works&sortby=pubdate) and Avery Leider
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2002%20-%20Symbolic%20Sets/Final%20Technical%20Paper.pdf)
 
