@@ -1,4 +1,4 @@
-<pre>## Welcome to the IT691-CS691-CS692-2020 wiki!
+## Welcome to the IT691-CS691-CS692-2020 wiki!
 
 # Calendar
 
@@ -164,11 +164,9 @@ Dayanand Dyawarashetty (IT691), [Karishma Saini](http://linkedin.com/in/karishma
 
 ### Index of Difficulty Measurement for Handedness with Biometric Authentication
 
-**Sadida Siddiqui, CS 691**
-
-**Aditee Verma, CS 692**
-
-**Tarik McLean, CS 692**
+**Sadida Siddiqui, CS 691**<br />
+**Aditee Verma, CS 692**<br />
+**Tarik McLean, CS 692**<br />
 
 > [![Data Integrity Model for Environmental Sensing](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/sadida-691.jpg?raw=true)](https://books.google.com/books?hl=en&lr=&id=ss2wDwAAQBAJ&oi=fnd&pg=PA413&ots=oFXWTRvKhp&sig=S0rmRlEyM0wvAuJYuguQEoYwsMU#v=onepage&q&f=false)
 
@@ -176,8 +174,8 @@ Dayanand Dyawarashetty (IT691), [Karishma Saini](http://linkedin.com/in/karishma
 
 ### Brain Signal Authentication for Human-Computer Interaction in Virtual Reality
 
-**Sonal Savaliya, CS 692**
-**Leonard Marino, CS 691**
+**Sonal Savaliya, CS 692**<br />
+**Leonard Marino, CS 691**<br />
 
 > [![Data Integrity Model for Environmental Sensing](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/sonal-692.jpg?raw=true)](https://ieeexplore.ieee.org/abstract/document/8919581)
 
@@ -204,4 +202,3 @@ Dayanand Dyawarashetty (IT691), [Karishma Saini](http://linkedin.com/in/karishma
 - [Scrum Primer](http://www.scrumprimer.org/)
 
 - [Pair Programming](https://collaboration.csc.ncsu.edu/laurie/Papers/Kindergarten.PDF)
-</pre>
