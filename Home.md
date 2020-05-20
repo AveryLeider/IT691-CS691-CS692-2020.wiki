@@ -26,7 +26,7 @@ Paula Medina, CS691, [Maurice Karnaugh](https://en.wikipedia.org/wiki/Maurice_Ka
 
 ### **Team 3 - Design Factors of 5G and Innovations to the Medical Field**
 
-Irwin Narayan, Vinod Antony, Guy Butler, Adrian Johnson, Charles C. Tappert and Avery Leider
+[Irwin Narayan](http://linkedin.com/in/irwin-narayan) (IT691), [Vinod Antony](http://linkedin.com/in/vinod-antony-9b58181a7) (IT691), [Guy Butler](linkedin.com/in/guy-butler-a16744b3) (IT691), Adrian Johnson (IT691), Charles C. Tappert and Avery Leider
 
 - [Presentation](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2003%20-%20Design%20Factors%20of%205G%20and%20Innovations%20to%20the%20Medical%20Field/Presentation.pdf)
 
