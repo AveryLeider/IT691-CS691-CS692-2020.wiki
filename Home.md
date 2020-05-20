@@ -8,6 +8,8 @@
 
 - [Project Deliverables](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/Project%20Deliverables.pdf)
 
+- [Weekly Project Status Report](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/Weekly%20Project%20Status%20Report.pdf)
+
 - [Other Templates](https://drive.google.com/drive/folders/1Xt-NX4JTX_pvExKtCDtfifDXh-b74smM?usp=sharing)
 
 # Courses - Spring 2020
