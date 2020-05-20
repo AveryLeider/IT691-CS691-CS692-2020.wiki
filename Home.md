@@ -74,7 +74,7 @@ Richard Alcalde, [Peter Bayiokos](http://linkedin.com/in/peter-bayiokos-9b4a1810
 
 ### **Team 8 - Adopting Blockchain in the Digital Music Industry**
 
-Pablo Blanco, Andi Maroge, Joe Porter, Avery Leider and Charles C. Tappert
+[Pablo Blanco](http://linkedin.com/in/pablo-blanco-9a02021a2) (IT691), [Andi Maroge](linkedin.com/in/andi-maroge-35550376) (IT691), [Joe Porter](linkedin.com/in/joe-porter-50b1301), Avery Leider and Charles C. Tappert
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2008%20-%20Adopting%20Blockchain%20in%20the%20Digital%20Music%20Industry/Final%20Technical%20Paper.pdf)
 
@@ -88,7 +88,7 @@ Pablo Blanco, Andi Maroge, Joe Porter, Avery Leider and Charles C. Tappert
 
 ### **Team 9 - Facebook Deepfakes Detection Challenge**
 
-Michael Leonardi, Ashutosh Misar, Sivakumar G. Pillai, Avery Leider, Charles Tappert
+[Michael Leonardi](linkedin.com/in/michael-leonardi) (IT691), [Ashutosh Misar](linkedin.com/in/ashutoshmisar) (CS692), [Sivakumar G. Pillai](linkedin.com/in/sivagp), Avery Leider, Charles Tappert
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2009%20-%20Facebook%20Deepfakes%20Detection%20Challenge/Final%20Technical%20Paper.pdf)
 
@@ -98,7 +98,7 @@ Michael Leonardi, Ashutosh Misar, Sivakumar G. Pillai, Avery Leider, Charles Tap
 
 ### **Team 11 - Public Safety Mobile App**
 
-Dayanand Dyawarashetty, Karishma Saini, Jorgelina Alba, Danny Squicciarini, Charles C Tappert and Avery M. Leider
+Dayanand Dyawarashetty (IT691), [Karishma Saini](linkedin.com/in/karishma-saini) (IT691), [Jorgelina Alba](linkedin.com/in/jorgelina-alba-5595ba121) (IT691), Danny Squicciarini (IT691), Charles C Tappert and Avery M. Leider
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2011%20-%20Public%20Safety%20Mobile%20App/Final%20Technical%20Paper.pdf)
 
