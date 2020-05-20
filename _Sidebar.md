@@ -1,3 +1,7 @@
+[Calendar](#calendar)
+
+[Templates](#templates)
+
 [Course CS691](#cs691)
 
 [Team 2](#team-2---symbolic-set-theory-for-scientists)
