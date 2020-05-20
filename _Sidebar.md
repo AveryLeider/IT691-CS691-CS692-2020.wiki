@@ -25,3 +25,9 @@
 [Team 9](#team-9---facebook-deepfakes-detection-challenge)
 
 [Team 11](#team-11---public-safety-mobile-app)
+
+[Published Works From 2019](#published-works-from-2019)
+
+[Projects Previous to 2019](#projects-previous-to-2019)
+
+[References](#references)
