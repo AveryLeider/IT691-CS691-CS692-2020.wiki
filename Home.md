@@ -129,7 +129,7 @@ Dayanand Dyawarashetty (IT691), [Karishma Saini](http://linkedin.com/in/karishma
 Leanne Keeley, CS 692
 Poorva P. Shelke, CS 692
 
-[![Data Integrity Model for Environmental Sensing](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/leanne-692.jpg?raw=true)](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/leanne-692.jpg?raw=true)
+[![Data Integrity Model for Environmental Sensing](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/leanne-692.jpg?raw=true)](https://link.springer.com/chapter/10.1007/978-3-030-14070-0_32)
 
 ## Projects Previous to 2019
 
