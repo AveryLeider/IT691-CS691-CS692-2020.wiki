@@ -16,7 +16,7 @@ Paula Medina (CS691), [Maurice Karnaugh](https://en.wikipedia.org/wiki/Maurice_K
 
 ### **Team 1 - Software Bug Triage using Machine Learning and Natural Language Processing**
 
-[Frank Russo](http://linkedin.com/in/frank1russo) (CS692), [Ramya Raju](http://linkedin.com/in/ramya-raju-b1489579) (CS692), [Carlo Clarke](http://linkedin.com/in/carlo-clarke-67b10ba3) (IT691), [Ning Yang](linkedin.com/in/ning-yang-929367183), [Anthony Escalona](linkedin.com/in/aescalona), Charles C. Tappert and Avery Leider
+[Frank Russo](http://linkedin.com/in/frank1russo) (CS692), [Ramya Raju](http://linkedin.com/in/ramya-raju-b1489579) (CS692), [Carlo Clarke](http://linkedin.com/in/carlo-clarke-67b10ba3) (IT691), [Ning Yang](http://linkedin.com/in/ning-yang-929367183), [Anthony Escalona](http://linkedin.com/in/aescalona), Charles C. Tappert and Avery Leider
 
 - [Final Technical Paper](https://github.com/AveryLeider/CS691-CS692-2020/blob/master/Team%2001%20-%20Software%20Bug%20Triage%20using%20Machine%20Learning%20and%20Natural%20Language%20Processing/Final%20Technical%20Paper.pdf)
 
