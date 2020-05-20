@@ -1,5 +1,5 @@
 [Calendar](#calendar)
-
+***
 [Templates](#templates)
 
 [Course CS691](#cs691)
