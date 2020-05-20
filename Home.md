@@ -122,6 +122,17 @@ Dayanand Dyawarashetty (IT691), [Karishma Saini](http://linkedin.com/in/karishma
 
 # Projects of Previous Years
 
+## Published Works From 2019
+
+Leanne Keeley, CS 692
+Poorva P. Shelke, CS 692
+
+Data Integrity Model for Environmental Sensing
+
+## Projects Previous to 2019
+
+[Previous Projects](http://www.csis.pace.edu/~ctappert/previous.htm)
+
 # References
 
 **Process**
