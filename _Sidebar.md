@@ -1,1 +1,0 @@
-[Team 2 - Symbolic Set Theory For Scientists](#Team 2 - Symbolic Set Theory For Scientists)
