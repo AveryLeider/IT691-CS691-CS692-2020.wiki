@@ -16,9 +16,9 @@
 
 ## CS691
 
-**Syllabus**
+### Syllabus
 
-[CS691_Syllabus](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/CS691_Syllabus.pdf)
+- [CS691_Syllabus](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/CS691_Syllabus.pdf)
 
 ### **Team 2 - Symbolic Set Theory For Scientists**
 
