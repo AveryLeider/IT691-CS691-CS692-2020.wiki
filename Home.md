@@ -30,7 +30,9 @@ Paula Medina (CS691), [Maurice Karnaugh](https://en.wikipedia.org/wiki/Maurice_K
 
 ## CS692
 
-[IT691 Capstone Project CS691-692 Computer Science Projects](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/CS%20692%20Spring%202020%20Tappert%20Syllabus.pdf)
+### Syllabus
+
+- [CS692_Syllabus](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/CS692_Syllabus.pdf)
 
 ### **Team 1 - Software Bug Triage using Machine Learning and Natural Language Processing**
 
