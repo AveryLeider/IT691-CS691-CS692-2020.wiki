@@ -16,7 +16,7 @@
 
 ## CS691
 
-### Syllabus
+**Syllabus**
 
 - [CS691_Syllabus](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/CS691_Syllabus.pdf)
 
@@ -30,7 +30,7 @@ Paula Medina (CS691), [Maurice Karnaugh](https://en.wikipedia.org/wiki/Maurice_K
 
 ## CS692
 
-### Syllabus
+**Syllabus**
 
 - [CS692_Syllabus](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/CS692_Syllabus.pdf)
 
