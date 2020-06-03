@@ -16,7 +16,9 @@
 
 ## CS691
 
-[IT691 Capstone Project CS691-692 Computer Science Projects](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/CS%20692%20Spring%202020%20Tappert%20Syllabus.pdf)
+### Syllabus
+
+[CS691_Syllabus](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/CS691_Syllabus.pdf)
 
 ### **Team 2 - Symbolic Set Theory For Scientists**
 
