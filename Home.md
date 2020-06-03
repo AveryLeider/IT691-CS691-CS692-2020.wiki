@@ -16,6 +16,8 @@
 
 ## CS691
 
+[IT691 Capstone Project CS691-692 Computer Science Projects](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/CS%20692%20Spring%202020%20Tappert%20Syllabus.pdf)
+
 ### **Team 2 - Symbolic Set Theory For Scientists**
 
 Paula Medina (CS691), [Maurice Karnaugh](https://en.wikipedia.org/wiki/Maurice_Karnaugh), [Charles C. Tappert](https://scholar.google.com/citations?hl=en&user=6GOycGUAAAAJ&view_op=list_works&sortby=pubdate) and [Avery Leider](https://www.linkedin.com/in/averyleider/)
@@ -25,6 +27,8 @@ Paula Medina (CS691), [Maurice Karnaugh](https://en.wikipedia.org/wiki/Maurice_K
 - [Drafts and Feedback](https://github.com/AveryLeider/CS691-CS692-2020/tree/master/Team%2002%20-%20Symbolic%20Sets/Drafts%20and%20Feedback)
 
 ## CS692
+
+[IT691 Capstone Project CS691-692 Computer Science Projects](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/CS%20692%20Spring%202020%20Tappert%20Syllabus.pdf)
 
 ### **Team 1 - Software Bug Triage using Machine Learning and Natural Language Processing**
 
