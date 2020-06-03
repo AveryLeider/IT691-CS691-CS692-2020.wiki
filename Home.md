@@ -16,7 +16,7 @@
 
 ## CS691
 
-### Syllabus
+**Syllabus**
 
 [CS691_Syllabus](https://github.com/AveryLeider/IT691-CS691-CS692-2020/blob/master/CS691_Syllabus.pdf)
 
