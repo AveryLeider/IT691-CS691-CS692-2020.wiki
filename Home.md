@@ -1,4 +1,4 @@
-## Welcome to the Spring IT691-CS691-CS692-2020 wiki!
+## Spring 2020 Projects wiki!
 
 # Calendar
 
